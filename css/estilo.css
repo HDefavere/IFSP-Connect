@@ -1,0 +1,209 @@
+html{
+    background-color: #cdedb7;
+}
+
+body{
+    font-family: 'Open Sans';
+    border: solid #0d3d10;
+    padding: 10px;
+}
+
+header{
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+header h1{
+  font-family: "Michroma", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+h2,h3{
+    font-family: Arial, sans-serif;
+}
+
+h1{
+    font-size: 300%;
+}
+
+h2{
+    font-size: 150%;
+}
+
+h3{
+    font-size: 100%;
+}
+
+p{
+    line-height: 1;
+}
+
+#principal{
+    color:#0d6efd;
+}
+
+table{
+    background-color: #4b4e91;
+    border: 2px solid #4b4e91;
+    border-radius: 6px;
+}
+
+td,th{
+    border-radius: 4px;
+    border: 1px solid #4b4e91;
+    text-align: center;
+    background-color: #f8fff2;
+}
+
+.borda p,h2,h3,table{
+    margin-left: 20px;
+}
+
+.borda img,video,audio{
+    padding: 20px;
+}
+
+.destaque{
+    text-decoration: underline;
+}
+
+input{
+    background-color: #cdedb7;
+    border: 2px solid #1f6523;
+}
+
+.card_border{
+    width: 20%;
+}
+
+.logo{
+    float: right;
+    width: 20%;
+}
+
+ul a{
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover{
+    text-decoration: underline;
+    color:#1f6523;
+}
+
+input:focus{
+    background: #ade7cc;
+    border: 2px dotted #0d3d10;
+    outline: none;
+}
+
+li a::before{
+    content: "📚";
+}
+
+input[type="password"]{
+    border: 2px solid #0d3d10;
+    outline: none;
+}
+
+.borda{
+    background-color: #e2f3d6;
+    border-radius: 20px;
+    padding: 1px;
+    margin-bottom: 10px;
+}
+
+.centro{
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.noticias img{
+    width: 30%;
+}
+
+form p{
+    font-weight: bold;
+    font-size: 100%;
+}
+
+.card{
+    padding: 10px;
+    margin: 10px;
+    border: .5em solid #1f6523;
+    width: 47.6%;
+    gap: 2px;
+    border-radius: 10px;
+    background-color: #f8fff2;
+    box-shadow: 5px 5px 0px #0d3d10;
+    box-sizing: border-box;
+}
+
+.card img{
+    padding: 10px;
+    width: 97%;
+    margin-left: 0px;
+}
+
+.card table{
+    margin-left: 0px;
+}
+
+.card_organizado{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+nav h3 {
+    margin: 10px;
+    padding: 10px;
+    color: black;
+    margin: 0 0 10px;
+    font-size: 1.5rem;
+}
+
+nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.7rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav a{
+    display: block;
+    padding: 0.7rem;
+    color: black;
+    text-decoration: none;
+    border-radius: 0.5rem;
+    transition: background-color 0.2s, transform 0.2s;
+    font-family: "Quantico", sans-serif;
+    font-style: normal;
+}
+
+nav a:hover, nav a:focus-visible {
+    background-color: #359830;
+    border-radius: 18px;
+    color: black;
+    transform: translateY(-0.2rem);
+}
+
+nav a:focus-visible {
+    outline: 2px solid white;
+    outline-offset: 3px;
+}
+
+nav, main, footer {
+    margin-top: 1rem;
+}
+
+nav{
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
